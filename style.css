@@ -42,7 +42,9 @@ a {
     background-color: #1F2937;
     justify-content: space-between;
     padding: 48px;
-    gap: 40px;
+    height: 300px;
+    gap: 80px;
+    flex-shrink: 1;
 }
 
 .left-hero {
@@ -57,15 +59,21 @@ a {
 
 .hero-img {
     height: 250px;
+    border-radius: 20px;
 }
 .left-text {
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
-    margin-bottom: 20px;
+    margin-bottom: 1px;
 }
 
 .left-p {
     font-size: 18px;
     color: #E5E7EB;
+    margin-bottom: 1px;
+}
+
+.hero-sign-up {
+    display: block;
 }
