@@ -36,3 +36,36 @@ a {
     margin-left: 48px;
     font-weight: 600;
 }
+
+.hero-section {
+    display: flex;
+    background-color: #1F2937;
+    justify-content: space-between;
+    padding: 48px;
+    gap: 40px;
+}
+
+.left-hero {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.hero-right {
+    display: flex;
+    align-items: center;
+}
+
+.hero-img {
+    height: 250px;
+}
+.left-text {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.left-p {
+    font-size: 18px;
+    color: #E5E7EB;
+}
