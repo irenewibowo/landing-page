@@ -40,21 +40,16 @@ a {
 .hero-section {
     display: flex;
     background-color: #1F2937;
-    justify-content: space-between;
+    justify-content: space-around;
     padding: 48px;
-    height: 300px;
-    gap: 80px;
-    flex-shrink: 1;
+    gap: 100px;
 }
 
 .left-hero {
     display: flex;
     flex-wrap: wrap;
-}
-
-.hero-right {
-    display: flex;
-    align-items: center;
+    flex-direction: column;
+    gap: 5px;
 }
 
 .hero-img {
@@ -65,13 +60,11 @@ a {
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
-    margin-bottom: 1px;
 }
 
 .left-p {
     font-size: 18px;
     color: #E5E7EB;
-    margin-bottom: 1px;
 }
 
 .hero-sign-up {
